@@ -1,6 +1,6 @@
 # Coral Edge TPU Keyword Spotter & Voice Control
 
-An Edge AI research project using the Google Coral USB Accelerator to recognize spoken phrases locally and demonstrate Windows keyboard/application control, with companion Raspberry Pi 5 synthetic model invocation and comparative latency analysis. This repository is the audio component of the [Coral vision and MobileViTv2 study](https://github.com/Shashwat9091/edge-ai-coral-raspberry-pi).
+An Edge AI research project using the Google Coral USB Accelerator to recognize spoken phrases locally and demonstrate Windows keyboard/application control, with companion Raspberry Pi 5 synthetic model invocation and comparative latency analysis. This repository is the audio component of the [Coral vision and MobileViTv2 study](https://github.com/Shashwat9091/coral-edge-tpu-computer-vision).
 
 ## Architecture
 
