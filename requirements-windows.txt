@@ -1,0 +1,7 @@
+# Historical Python 3.9 Coral setup. Platform wheels and drivers are required.
+numpy==1.26.4
+pycoral==2.0.0
+tflite-runtime==2.5.0.post1
+PyAudio==0.2.14
+PyUserInput
+pygame

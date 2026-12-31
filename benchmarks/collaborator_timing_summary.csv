@@ -1,0 +1,5 @@
+variant,run,steady_state_inferences,invoke_median_ms,compute_mean_ms,mic_wait_mean_ms,features_median_ms
+modified,run1,180,1.415,3.286206,325.880033,1.385
+original,original1,179,1.458,3.414726,326.180134,1.257
+modified,game1,271,1.387,3.320343,326.020236,1.382
+original,original_90s,271,1.485,3.511579,325.931454,1.207

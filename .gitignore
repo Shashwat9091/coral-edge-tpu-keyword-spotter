@@ -1,0 +1,24 @@
+# Local environments, hardware outputs, data and model weights
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+coral-env/
+coral_env/
+vit-env/
+.env
+.env.*
+*.tflite
+*.pt
+*.onnx
+*.npy
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.wav
+*.mp3
+results/
+results_deit/
+artifacts/
+.pytest_cache/
